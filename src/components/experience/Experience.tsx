@@ -98,8 +98,8 @@ export default function Experience() {
       period: "Jun 2025 – Present",
       description: [
         [
-          "Grew DzStore, a Shopify-style store builder, from zero to 2,000+ merchants within 4 months of launch",
-          ", with 5,000+ products, ~300 orders a week, 13M+ DZD (~$100K) in delivered merchant sales, and 70+ paid Pro subscriptions, on zero ad spend.",
+          "Grew DzStore, a Shopify-style store builder, from zero to 3,100+ merchants within 7 months of launch",
+          ", with 9,000+ products, ~300 orders a week, 28M+ DZD (~$210K) in orders processed, and 80+ merchants who paid for Pro, on zero ad spend.",
         ],
         [
           "Led the product end to end",
@@ -111,15 +111,15 @@ export default function Experience() {
         ],
         [
           "Designed the multi-tenant architecture",
-          ": one Next.js app serves 1,650+ storefronts by host header, with per-store query scoping, row-level security, and automatic HTTPS on custom domains.",
+          ": one Next.js app serves 2,600+ storefronts by host header, with per-store query scoping, row-level security, and automatic HTTPS on custom domains.",
         ],
         [
           "Cut marketplace page weight by 80% and server response time by 64%",
           " (3.4MB to 675KB, 1.32s to 0.47s) by moving search and pagination server-side and speeding up the slowest SQL query 4x.",
         ],
         [
-          "Boosted Google Search clicks by 780% in 90 days, to 10K+ total and 4K+ in the last 28 days",
-          ", reaching 40K+ monthly visits through technical SEO across 15,000+ indexed pages.",
+          "Boosted Google Search clicks by 780% in 90 days, to 23K+ total and 6.8K+ in the last 28 days",
+          ", reaching 80K+ monthly visits through technical SEO across 15,000+ indexed pages.",
         ],
         [
           "Launched the React Native merchant app and integrated 100+ delivery carriers",

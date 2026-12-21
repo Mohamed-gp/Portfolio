@@ -9,7 +9,7 @@ export default function OpengraphImage() {
   const chips = [
     "Analytics Depot · Frontend Lead",
     "HaulHub · live on iOS & Android",
-    "DzStore · 2,000+ merchants",
+    "DzStore · 3,100+ merchants",
   ];
 
   return new ImageResponse(

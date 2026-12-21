@@ -80,10 +80,9 @@ export default function Hero() {
               </a>
               , a Shopify-style store builder that grew to{" "}
               <strong className="text-foreground">
-                2,000+ merchants, 70+ paying subscribers, and ~300 orders a
-                week
+                3,100+ merchants (80+ have paid for Pro) and ~300 orders a week
               </strong>{" "}
-              within 4 months, with zero ad spend.
+              within 7 months, with zero ad spend.
             </p>
 
             {/* Prominent contact bar */}

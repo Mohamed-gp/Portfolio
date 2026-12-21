@@ -254,15 +254,15 @@ export default function Projects() {
           caption: "Trilingual by design: Arabic (RTL), French, English",
         },
       ],
-      tagline: "A Shopify-style store builder: 2,000+ merchants and 70+ paying subscribers in 4 months, with zero ad spend.",
+      tagline: "A Shopify-style store builder: 3,100+ merchants, 80+ of whom have paid for Pro, in 7 months, with zero ad spend.",
       description: [
-        "Founder and lead engineer. 2,000+ merchants, 5,000+ products, 13M+ DZD (~$100K) in delivered sales and 70+ paid Pro subscriptions within 4 months of launch.",
+        "Founder and lead engineer. 3,100+ merchants, 9,000+ products, 28M+ DZD (~$210K) in orders processed and 80+ merchants who paid for Pro within 7 months of launch.",
         "Doubled weekly orders (+127%) by shipping one-click Buy Now on every storefront.",
         "One Next.js app serves every store by host header, with each query scoped to the owning store and row-level security as a second wall.",
         "Cut marketplace page weight by 80% and response time by 64% by moving search and pagination server-side; the slowest SQL query now runs 4x faster.",
         "Multi-tenant storefronts on custom domains, payments, themes, and 100+ delivery carriers behind 6 reusable adapters.",
         "React Native merchant app for iOS and Android, Arabic RTL included.",
-        "10K+ Google Search clicks (4K+ in the last 28 days), up 780% in 90 days, and 40K+ monthly visits, all organic.",
+        "23K+ Google Search clicks (6.8K+ in the last 28 days), up 780% in 90 days, and 80K+ monthly visits, all organic.",
       ],
       features: [
         "Launch a store in seconds, no code",
@@ -272,7 +272,7 @@ export default function Projects() {
       hardest:
         "Multi-tenancy: one Next.js app serves every store by reading the host header, every query is scoped to the store that owns the data, and a least-privilege database role with row-level security is a second wall, so no merchant can ever see another's orders. Custom domains get HTTPS automatically through Caddy on-demand TLS.",
       status: "Live",
-      highlight: "2,000+ merchants · 70+ paying in 4 months",
+      highlight: "3,100+ merchants · 80+ paid Pro in 7 months",
       role: "Founder & Lead Engineer",
       technologies: [
         "Next.js",
