@@ -71,7 +71,7 @@ const clients: Client[] = [
     link: "https://www.linkedin.com/in/mohamedouterbah/details/recommendations/",
     reviews: [
       {
-        text: "Mohamed handled full-stack web development for us, front end to back end: building the interfaces users see, the server logic behind them, and making sure it all works together in production. He also brings solid AI engineering skills, including RAG systems that let AI answer from a company's own data. What stands out is how he works. He understands the business need before writing code, moves fast without cutting corners, and owns his work from idea to launch. If you need a developer who can take a web product from zero to live on his own, Mohamed is that person.",
+        text: "Mohamed handled full-stack web development for us, front end to back end: building the interfaces users see, the server logic behind them, and making sure it all works together in production. He also brings solid AI engineering skills, including RAG systems that let AI answer from a company's own data. What stands out is how he works. He understands the business need before writing code, moves fast without cutting corners, and owns his work from idea to launch. He joined us early, when we were a small team with big ambitions, and showed up with the same commitment as if it were his own company. If you need a developer who can take a web product from zero to live on his own, Mohamed is that person.",
         rating: 5,
         date: "2026-12-14",
         platform: "LinkedIn",
