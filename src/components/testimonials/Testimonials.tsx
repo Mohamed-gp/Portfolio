@@ -64,32 +64,17 @@ const clients: Client[] = [
   },
   {
     id: 2,
-    displayName: "mustafa nawaz",
-    avatar: null,
-    countryName: "United Kingdom",
-    project: "Cribbix",
-    projectUrl: "https://cribbix.com/",
-    link: "https://www.fiverr.com/mohamedouterbah?public_mode=true",
-    reviews: [
-      {
-        text: "Mohamed is an excellent software engineer. he will work meticulously to align product to the vision and goes above and beyond to deliver. Enjoyed working with Mohamed a lot and looking forward to working together again.",
-        rating: 5,
-        date: "2026-03-21",
-      },
-    ],
-  },
-  {
-    id: 3,
-    displayName: "hamididz",
+    displayName: "Mohammed Hamidi",
     avatar: "/clients/hamididz.webp",
     countryName: "Japan",
-    project: "ArtisBay",
-    link: "https://www.fiverr.com/mohamedouterbah?public_mode=true",
+    title: "Sales Manager, Autocom Japan",
+    link: "https://www.linkedin.com/in/mohamedouterbah/details/recommendations/",
     reviews: [
       {
-        text: "We assigned him the task of enhancing font responsiveness, which he executed flawlessly. Beyond that, he proactively suggested valuable improvements that further optimized the design. His communication was clear and professional, and his skills were truly outstanding. Highly recommended!",
+        text: "Mohamed handled full-stack web development for us, front end to back end: building the interfaces users see, the server logic behind them, and making sure it all works together in production. He also brings solid AI engineering skills, including RAG systems that let AI answer from a company's own data. What stands out is how he works. He understands the business need before writing code, moves fast without cutting corners, and owns his work from idea to launch. If you need a developer who can take a web product from zero to live on his own, Mohamed is that person.",
         rating: 5,
-        date: "2025-03-21",
+        date: "2026-12-14",
+        platform: "LinkedIn",
       },
     ],
   },
@@ -105,7 +90,7 @@ export default function Testimonials() {
         </h2>
 
         {/* Cards Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-5xl mx-auto">
           {clients.map((client) => {
             const latestReview = client.reviews[client.reviews.length - 1];
 
@@ -188,7 +173,7 @@ export default function Testimonials() {
                         </div>
                       )
                     ) : (
-                      <span />
+                      <span className="h-6" />
                     )}
                     <a
                       href={client.link}
