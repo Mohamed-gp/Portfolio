@@ -214,7 +214,8 @@ export default function RootLayout({ children }: RootLayoutProps) {
               ],
               alumniOf: {
                 "@type": "EducationalOrganization",
-                name: "Master's Degree in Computer Science",
+                name: "École Supérieure en Sciences et Technologies de l'Informatique et du Numérique (ESTIN)",
+                url: "https://estin.dz/",
               },
               award: [
                 "Frontend Lead at Analytics Depot (AI analytics SaaS)",

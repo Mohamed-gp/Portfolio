@@ -175,8 +175,8 @@ export default function Experience() {
   const education = [
     {
       degree: "Master's in Computer Science, AI & Data Science",
-      institution: "ESTIN, Algeria",
-      period: "Expected 2027",
+      institution: "ESTIN, Béjaïa, Algeria",
+      period: "Expected June 2027",
     },
   ];
 
